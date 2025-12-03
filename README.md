@@ -1,7 +1,7 @@
 # PlatinumRx Assignment
 
-> This repository contains complete solutions for the PlatinumRx Data Analyst assignment.  
-> It covers SQL, Spreadsheet, and Python tasks with clearly documented approaches and clean, production-ready code.
+* This repository contains complete solutions for the PlatinumRx Data Analyst assignment.  
+* It covers SQL, Spreadsheet, and Python tasks with clearly documented approaches and clean, production-ready code.
 
 ---
 
@@ -9,7 +9,7 @@
 
 ---
 
-## 1. SQL Solutions
+## 1. SQL Solutions 🛢️
 
 ### **Hotel Management System – SQL A**
 Includes:
@@ -55,7 +55,7 @@ Includes:
 
 ---
 
-## 2. Spreadsheet Solutions
+## 2. Spreadsheet Solutions 𝄜
 
 ### **Ticket Analysis Workbook**
 Includes:
@@ -66,7 +66,7 @@ Includes:
 
 ---
 
-## 3. Python Solutions
+## 3. Python Solutions 🐍
 
 ### **Scripts Included**
 1. **Time Converter**
@@ -114,17 +114,17 @@ python 02_Remove_Duplicates.py
 ```
 
 Both include:
-- interactive mode  
-- predefined test cases  
+- Interactive mode  
+- Predefined test cases  
 
 ---
 
 ## 📊 Key Features
-- ✔️ Detailed comments throughout the code  
-- ✔️ Error-handled Python scripts  
-- ✔️ SQL written for performance & clarity  
-- ✔️ All Excel formulas validated  
-- ✔️ Covers edge-case handling across all tasks  
+- ✅ Detailed comments throughout the code  
+- ✅ Error-handled Python scripts  
+- ✅ SQL written for performance & clarity  
+- ✅ All Excel formulas validated  
+- ✅ Covers edge-case handling across all tasks  
 
 ---
 
